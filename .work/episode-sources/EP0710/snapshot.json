@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "episode": 710,
+  "official": {
+    "youtube_id": "4gYDl3wY8fA",
+    "youtube_title": "EP710 | 🍒",
+    "published_at": "2026-10-31T08:05:38+00:00",
+    "duration_seconds": 3053
+  },
+  "archive": {
+    "filename": "EP710_小次郎看盤與喪失宙斯法則.md",
+    "display_title": "小次郎看盤與喪失宙斯法則",
+    "date": "2026-10-31",
+    "summary": "扮成小次郎參加兒子學校的萬聖節活動，台股卻崩到 Garmin 抓到他整早高壓，演到中午就回家；也檢討自己等到反彈買太多、徒增損失。市場端談融資沒減、大量卡在正二，財報都好卻照樣大爆炸，硬要找理由就是現金流；Google 模型登頂反而重摔，分析對了市場卻不給回饋，這就是喪失宙斯法則，因此更加保守，也提醒還在強勢的東西可能只是 Pod 回補。Q&A 從 Live MK 時代的老聽眾回後山服務、獨尻悟道，聊到陪兒子睡覺時的未來人想像。"
+  },
+  "transcript": {
+    "path": "transcript.md",
+    "size_bytes": 64607,
+    "sha256": "67428395de4d8484bbf003678e727fc8bb2054bfe4c65110d9fb904d9ce5d092"
+  },
+  "provenance": {
+    "source_urls": {
+      "archive_index": "https://whatmkreallysaid.com/episodes.json",
+      "duration_metadata": "https://feeds.soundon.fm/podcasts/954689a5-3096-43a4-a80b-7810b219cef3.xml",
+      "transcript": "https://whatmkreallysaid.com/episodes/EP710_%E5%B0%8F%E6%AC%A1%E9%83%8E%E7%9C%8B%E7%9B%A4%E8%88%87%E5%96%AA%E5%A4%B1%E5%AE%99%E6%96%AF%E6%B3%95%E5%89%87.md",
+      "youtube_metadata": "https://www.youtube.com/feeds/videos.xml?channel_id=UC23rnlQU_qE3cec9x709peA"
+    },
+    "fetched_at": "2026-12-11T02:10:44.319601+00:00"
+  },
+  "content_sha256": "4b868af279c9cc31342c5e2d5871c12f017bfce0ad5ca67ab2219876149325db"
+}

@@ -1,6 +1,6 @@
 # 全集索引
 
-共 703 集節目（702 支公開 YouTube 影片）、5,406 章、10,812 條逐字稿摘錄；涵蓋 EP1–EP703。章節按完整逐字稿內容順序編排，非精確時間碼。
+共 711 集節目（710 支公開 YouTube 影片）、5,469 章、10,938 條逐字稿摘錄；涵蓋 EP1–EP711。章節按完整逐字稿內容順序編排，非精確時間碼。
 
 ## 📚 主題專題深度指南 (Thematic Topic Guides)
 
@@ -17,7 +17,7 @@
 
 | 年份 | 集數 |
 |---:|---:|
-| 2026 | 80 |
+| 2026 | 88 |
 | 2025 | 105 |
 | 2024 | 104 |
 | 2023 | 104 |
@@ -29,6 +29,14 @@
 
 | 集數 | 日期 | 片長 | 章節 | 標題 | 連結 |
 |---:|:---:|---:|---:|---|:---:|
+| [EP711](episodes/EP0711.md) | 2026-11-04 | 49:34 | 7 | 不用養牛與魏軍武將面相 | [觀看](https://www.youtube.com/watch?v=D6bBOFrKf9U) |
+| [EP710](episodes/EP0710.md) | 2026-10-31 | 50:53 | 8 | 小次郎看盤與喪失宙斯法則 | [觀看](https://www.youtube.com/watch?v=4gYDl3wY8fA) |
+| [EP709](episodes/EP0709.md) | 2026-10-28 | 52:15 | 8 | 跑步練心與S1恐怖平衡 | [觀看](https://www.youtube.com/watch?v=rOxoB0xqfiw) |
+| [EP708](episodes/EP0708.md) | 2026-10-24 | 53:45 | 8 | 懶得二刷與GPU航空業 | [觀看](https://www.youtube.com/watch?v=8yxCM_hU0Z0) |
+| [EP707](episodes/EP0707.md) | 2026-10-21 | 50:47 | 8 | 活俠傳小梅線與算力六個月回本 | [觀看](https://www.youtube.com/watch?v=uAn05QOx_CY) |
+| [EP706](episodes/EP0706.md) | 2026-10-17 | 52:06 | 8 | Roadster跳跳車與糖豆人盤面 | [觀看](https://www.youtube.com/watch?v=esxnwq58ZyM) |
+| [EP705](episodes/EP0705.md) | 2026-10-14 | 49:58 | 8 | 人多的地方與賭場不要哭 | [觀看](https://www.youtube.com/watch?v=qlKNIwKglEg) |
+| [EP704](episodes/EP0704.md) | 2026-10-10 | 50:16 | 8 | 曼報Pro年會與Marvell上修 | [觀看](https://www.youtube.com/watch?v=ZCiJlJ7n_E4) |
 | [EP703](episodes/EP0703.md) | 2026-10-07 | 50:44 | 8 | EP703 \| 🏈 | [觀看](https://www.youtube.com/watch?v=eMRkc_sEKA8) |
 | [EP702](episodes/EP0702.md) | 2026-10-03 | 53:38 | 7 | 抽不到Radiohead與光模組禁令 | [觀看](https://www.youtube.com/watch?v=jnCOZwkndlg) |
 | [EP701](episodes/EP0701.md) | 2026-09-30 | 51:20 | 7 | Roadster下訂與小IC設計表態 | [觀看](https://www.youtube.com/watch?v=8tczWCtxewk) |

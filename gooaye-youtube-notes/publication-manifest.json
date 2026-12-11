@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "created_at": "2026-10-20T08:16:49.397307Z",
+  "created_at": "2026-12-11T02:15:23.350464Z",
   "source_episodes": [
     1,
     2,
@@ -704,7 +704,15 @@
     700,
     701,
     702,
-    703
+    703,
+    704,
+    705,
+    706,
+    707,
+    708,
+    709,
+    710,
+    711
   ],
   "topic_catalog": [
     "ai-hardware-and-semiconductor",
@@ -712,18 +720,18 @@
     "investment-mindset-and-risk-control",
     "macro-cycle-and-asset-allocation"
   ],
-  "total_chapters": 5406,
-  "total_seconds": 1997218,
+  "total_chapters": 5469,
+  "total_seconds": 2021792,
   "artifacts": [
     {
       "path": "README.md",
       "size_bytes": 2097,
-      "sha256": "78ac82adcd39e08861878485fd4ab91f182fe1a87b9995e4027ee76d974bfb76"
+      "sha256": "b6dfc1e3b9fda96c5b6337f501c71ccd85753ba01b64dc559d530ba587e756a9"
     },
     {
       "path": "_index.md",
-      "size_bytes": 113416,
-      "sha256": "9e3aea8492e6385b8bd079ed9128b05969d43047584fa70d6fbfefed42fcc286"
+      "size_bytes": 114610,
+      "sha256": "3256d89db2f69ac28b394e939be7eaecaa3aa1fa22be08faa507feaea0573fda"
     },
     {
       "path": "episodes/EP0001.full.md",
@@ -7756,29 +7764,109 @@
       "sha256": "ecdd7c43d1f19b64de6ecea3f5201e87ecfb823c0cf3105c42d40ccbce0dd50b"
     },
     {
+      "path": "episodes/EP0704.full.md",
+      "size_bytes": 14517,
+      "sha256": "fdd42c58c898e6b918d586b8a1049efac02d9f48c107f6c68766aacb6a1b8814"
+    },
+    {
+      "path": "episodes/EP0704.md",
+      "size_bytes": 7059,
+      "sha256": "815bc8f358f722b31d5f56aec0c294c7118085173c2171bf5c812887d22faab4"
+    },
+    {
+      "path": "episodes/EP0705.full.md",
+      "size_bytes": 13757,
+      "sha256": "386c8d4ea406c8e5dcd45d704112e5de611a645faf2f7760eb77481ad51d29b7"
+    },
+    {
+      "path": "episodes/EP0705.md",
+      "size_bytes": 7234,
+      "sha256": "9a0c45a9c31005c7c61590b4063659df84668b1e7f47070d23fb6c7fe9681058"
+    },
+    {
+      "path": "episodes/EP0706.full.md",
+      "size_bytes": 15584,
+      "sha256": "13cc50d84bf610aa66a1f5e6620b6d638651f97f175a6bad8260ae6a098354dd"
+    },
+    {
+      "path": "episodes/EP0706.md",
+      "size_bytes": 7874,
+      "sha256": "604f1eae62e8a52e1ed4a6418f89f582e68c15da26ffb6b6789c59ecffb36626"
+    },
+    {
+      "path": "episodes/EP0707.full.md",
+      "size_bytes": 15131,
+      "sha256": "0ad843d7820305ace284c47f2412efa6be2e87753199bb8d09ed700f56581f71"
+    },
+    {
+      "path": "episodes/EP0707.md",
+      "size_bytes": 7563,
+      "sha256": "1187a1c2a02e3dd59028582d691224272f41e506bb56e565b3adebc776f7c888"
+    },
+    {
+      "path": "episodes/EP0708.full.md",
+      "size_bytes": 15268,
+      "sha256": "3a1b0fc535853548d4ccc5c486df6d06a3ba7285db3a3c78a6a5423ced62efe6"
+    },
+    {
+      "path": "episodes/EP0708.md",
+      "size_bytes": 7558,
+      "sha256": "379d46e8e47a6f1370a8b357db0248df4d40264ab2e543efd5bf4b1bed0abf62"
+    },
+    {
+      "path": "episodes/EP0709.full.md",
+      "size_bytes": 14864,
+      "sha256": "12a4531174a647cc63c54c2bf8d17301962afb8f4f5ff05fb3d1f34cd7f4c631"
+    },
+    {
+      "path": "episodes/EP0709.md",
+      "size_bytes": 7570,
+      "sha256": "9157155713b1861b2901033a94c082f86d61af7b8d8dce6db29b31ec4ce64d35"
+    },
+    {
+      "path": "episodes/EP0710.full.md",
+      "size_bytes": 15074,
+      "sha256": "e513e85e4be8523735dfb0ce8fd37d1215503a0ffdc8f7fae3c6520fa0f96707"
+    },
+    {
+      "path": "episodes/EP0710.md",
+      "size_bytes": 7873,
+      "sha256": "d472eab3d7fa900023537fb21097c40bdc1105f65fa23b0d226bc0f153664c06"
+    },
+    {
+      "path": "episodes/EP0711.full.md",
+      "size_bytes": 11666,
+      "sha256": "87d40f1f8ca41b05af5ef6cd6f6bcb2fe323adac54bf2ee1563d4f2b065b2014"
+    },
+    {
+      "path": "episodes/EP0711.md",
+      "size_bytes": 6343,
+      "sha256": "ff74587f750d39d264666511cd742605dcbf62af3baa250ee56135aad0289e50"
+    },
+    {
       "path": "topics/README.md",
       "size_bytes": 2538,
-      "sha256": "a5144c1a975b15075d65632df0108b29c5472fc3367a32e15c6c3cab1abe4e64"
+      "sha256": "69d0051e3d6bfaf7b1d6bb70b777e77dcf16823dddb64aa41a0ba5cf4415117e"
     },
     {
       "path": "topics/ai-hardware-and-semiconductor.md",
-      "size_bytes": 250865,
-      "sha256": "154be7888e850954a33a6bd9d1033a99675bcc2a6ba3f21475a4ddbf0264231c"
+      "size_bytes": 255294,
+      "sha256": "0e1d7efe0e01206fdd0cfd1596c0e796f684e0aa36ac3fe7f1bec181a3ab5c94"
     },
     {
       "path": "topics/apple-and-consumer-electronics.md",
-      "size_bytes": 678105,
-      "sha256": "e11a0376ce2650d079603ef434495f7b4f62f8aa3085a426a2a3637bd795a42d"
+      "size_bytes": 682780,
+      "sha256": "044ed3cbddb857eba1bc1cca9d5790428f3cc9d7071cd7978ee145add673024e"
     },
     {
       "path": "topics/investment-mindset-and-risk-control.md",
-      "size_bytes": 854611,
-      "sha256": "815a2f1a209b210fab8789c7ee275dc593b7da0e57ea6fd383c3016be5b300d1"
+      "size_bytes": 861075,
+      "sha256": "2b122940d1d86edc90d893416162f5ec936201dfe44282ac46c932a9df346866"
     },
     {
       "path": "topics/macro-cycle-and-asset-allocation.md",
-      "size_bytes": 595460,
-      "sha256": "f4c64ab273ec4b97b32d496827a6daa8fbe3575e10235047f6f23ed59a6c4efe"
+      "size_bytes": 596618,
+      "sha256": "fe485a15b4e16b416e46c2d1be99692ac6c662426763d7a0d2c631a09c0d72a7"
     }
   ]
 }

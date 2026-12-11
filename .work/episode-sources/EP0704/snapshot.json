@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "episode": 704,
+  "official": {
+    "youtube_id": "ZCiJlJ7n_E4",
+    "youtube_title": "EP704 | 🐘",
+    "published_at": "2026-10-10T08:07:02+00:00",
+    "duration_seconds": 3016
+  },
+  "archive": {
+    "filename": "EP704_曼報Pro年會與Marvell上修.md",
+    "display_title": "曼報Pro年會與Marvell上修",
+    "date": "2026-10-10",
+    "summary": "參加曼報 Pro 年會，聊 Manny 雪中送炭的情分、為什麼不要搜自己的名字，以及當一個好人與人的天花板。市場端拆解 FT 把 OpenAI 700 億美元年化營收修正到 500 億引發的閃崩，主委認為那些數字多半是 noise；再看 Marvell Investor Day 重申連接才是主菜，以及切 BMC 這類現在營收很小、不代表以後不大的機會。Q&A 16 則，從用川普聲音祝福、MBTI 準不準，聊到東京巨蛋與遠距戀愛。"
+  },
+  "transcript": {
+    "path": "transcript.md",
+    "size_bytes": 61367,
+    "sha256": "8f428013f13112894caa3c5cd405e4f6d64b4f415ca73b064c5841ed366b7676"
+  },
+  "provenance": {
+    "source_urls": {
+      "archive_index": "https://whatmkreallysaid.com/episodes.json",
+      "duration_metadata": "https://feeds.soundon.fm/podcasts/954689a5-3096-43a4-a80b-7810b219cef3.xml",
+      "transcript": "https://whatmkreallysaid.com/episodes/EP704_%E6%9B%BC%E5%A0%B1Pro%E5%B9%B4%E6%9C%83%E8%88%87Marvell%E4%B8%8A%E4%BF%AE.md",
+      "youtube_metadata": "https://www.youtube.com/@Gooaye/videos"
+    },
+    "fetched_at": "2026-12-11T02:10:36.341320+00:00"
+  },
+  "content_sha256": "bf28e356e35c6ade63bd6fb303ae30bb90504dc6d058bee0f6e5531a52047d1d"
+}
