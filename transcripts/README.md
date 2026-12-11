@@ -2,8 +2,8 @@
 
 本目錄為獨立永久封存的股癌 (Gooaye) Podcast 完整逐字稿集合，旨在作為防範外部非官方逐字稿網站（如 whatmkreallysaid.com）未來可能下線或資料失聯的獨立冷備份存檔層。
 
-- **總集數：** 703 集 (EP0001 - EP0703)
-- **涵蓋時間：** 2020-02-27 至 2026-10-07
+- **總集數：** 711 集 (EP0001 - EP0711)
+- **涵蓋時間：** 2020-02-27 至 2026-11-04
 - **規格：** 包含標準 YAML Frontmatter；第三方逐字稿保留原文，自動語音轉錄另列音訊與模型來源。
 - **存放定位：** 獨立於 `.work/` 處理管線與 `gooaye-youtube-notes/` 雙層導航筆記發布目錄之外
 - **來源：** 各集記錄逐字稿來源；自動轉錄不代表已逐句人工校對。
@@ -715,3 +715,11 @@
 | EP0701 | 2026-09-30 | 51:20 | Roadster下訂與小IC設計表態 | [EP0701.md](EP0701.md) | [YouTube](https://www.youtube.com/watch?v=8tczWCtxewk) |
 | EP0702 | 2026-10-03 | 53:38 | 抽不到Radiohead與光模組禁令 | [EP0702.md](EP0702.md) | [YouTube](https://www.youtube.com/watch?v=jnCOZwkndlg) |
 | EP0703 | 2026-10-07 | 50:44 | EP703 \| 🏈 | [EP0703.md](EP0703.md) | [YouTube](https://www.youtube.com/watch?v=eMRkc_sEKA8) |
+| EP0704 | 2026-10-10 | 50:16 | 曼報Pro年會與Marvell上修 | [EP0704.md](EP0704.md) | [YouTube](https://www.youtube.com/watch?v=ZCiJlJ7n_E4) |
+| EP0705 | 2026-10-14 | 49:58 | 人多的地方與賭場不要哭 | [EP0705.md](EP0705.md) | [YouTube](https://www.youtube.com/watch?v=qlKNIwKglEg) |
+| EP0706 | 2026-10-17 | 52:06 | Roadster跳跳車與糖豆人盤面 | [EP0706.md](EP0706.md) | [YouTube](https://www.youtube.com/watch?v=esxnwq58ZyM) |
+| EP0707 | 2026-10-21 | 50:47 | 活俠傳小梅線與算力六個月回本 | [EP0707.md](EP0707.md) | [YouTube](https://www.youtube.com/watch?v=uAn05QOx_CY) |
+| EP0708 | 2026-10-24 | 53:45 | 懶得二刷與GPU航空業 | [EP0708.md](EP0708.md) | [YouTube](https://www.youtube.com/watch?v=8yxCM_hU0Z0) |
+| EP0709 | 2026-10-28 | 52:15 | 跑步練心與S1恐怖平衡 | [EP0709.md](EP0709.md) | [YouTube](https://www.youtube.com/watch?v=rOxoB0xqfiw) |
+| EP0710 | 2026-10-31 | 50:53 | 小次郎看盤與喪失宙斯法則 | [EP0710.md](EP0710.md) | [YouTube](https://www.youtube.com/watch?v=4gYDl3wY8fA) |
+| EP0711 | 2026-11-04 | 49:34 | 不用養牛與魏軍武將面相 | [EP0711.md](EP0711.md) | [YouTube](https://www.youtube.com/watch?v=D6bBOFrKf9U) |

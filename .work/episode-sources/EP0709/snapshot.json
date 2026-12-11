@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "episode": 709,
+  "official": {
+    "youtube_id": "rOxoB0xqfiw",
+    "youtube_title": "EP709 | ⭐️",
+    "published_at": "2026-10-28T09:01:01+00:00",
+    "duration_seconds": 3135
+  },
+  "archive": {
+    "filename": "EP709_跑步練心與S1恐怖平衡.md",
+    "display_title": "跑步練心與S1恐怖平衡",
+    "date": "2026-10-28",
+    "summary": "跑步改用心跳控制，主委分享「跑步是練心」與 Garmin 970 的心得；拿到 Apple Duo 半小時就想送老婆，被老婆勸退，也回應被講成炫富頻道。市場端逐項拆解 Anthropic 的 S1：營收一季一季翻、老客戶多花 9 倍、與 Broadcom 的換股條款，結論是恐怖平衡，它爆掉大家都會爆掉，主委也說自己會參與 IPO。Q&A 從盤中到底在看什麼、學測國文 13 還 14 分，聊到 Panamera GTS 怎麼選。"
+  },
+  "transcript": {
+    "path": "transcript.md",
+    "size_bytes": 66134,
+    "sha256": "a9a389f5fe674b51051cf13d5580bd546bf7fccc3796a63b37c2d89ea84abd49"
+  },
+  "provenance": {
+    "source_urls": {
+      "archive_index": "https://whatmkreallysaid.com/episodes.json",
+      "duration_metadata": "https://feeds.soundon.fm/podcasts/954689a5-3096-43a4-a80b-7810b219cef3.xml",
+      "transcript": "https://whatmkreallysaid.com/episodes/EP709_%E8%B7%91%E6%AD%A5%E7%B7%B4%E5%BF%83%E8%88%87S1%E6%81%90%E6%80%96%E5%B9%B3%E8%A1%A1.md",
+      "youtube_metadata": "https://www.youtube.com/feeds/videos.xml?channel_id=UC23rnlQU_qE3cec9x709peA"
+    },
+    "fetched_at": "2026-12-11T02:10:43.423591+00:00"
+  },
+  "content_sha256": "d6851576c7ee42b3db14ca4140e91c8c7b9286cca0d642e06bb20ac9597916e9"
+}

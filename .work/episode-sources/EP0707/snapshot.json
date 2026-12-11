@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "episode": 707,
+  "official": {
+    "youtube_id": "uAn05QOx_CY",
+    "youtube_title": "EP707 | 🦋",
+    "published_at": "2026-10-21T09:22:11+00:00",
+    "duration_seconds": 3047
+  },
+  "archive": {
+    "filename": "EP707_活俠傳小梅線與算力六個月回本.md",
+    "display_title": "活俠傳小梅線與算力六個月回本",
+    "date": "2026-10-21",
+    "summary": "《活俠傳》更新小梅線、小竹線，主委玩到廢寢忘食，這款遊戲也間接促成蕭南資本成立；也聊大佳河濱公園試跑、心跳飆到 170，以及怎麼用飲料謝謝醫護。市場端看 SpaceX 財報：馬斯克不簽長約，預期算力明年六個月回本；NAND 需求微幅下修，載板缺貨卻卡在良率與無塵室，基本面好的公司太多、資金有限。主委也澄清部位只是調節，不是看空。Q&A 從住婆家的家庭界線、被合夥團隊背叛，聊到人生 Top 3 的電影、動漫與音樂家。"
+  },
+  "transcript": {
+    "path": "transcript.md",
+    "size_bytes": 65077,
+    "sha256": "0b9d6a4f4e2316778f671fb98a117e500d6719c2bb921eaa55f997c57dcdb0b0"
+  },
+  "provenance": {
+    "source_urls": {
+      "archive_index": "https://whatmkreallysaid.com/episodes.json",
+      "duration_metadata": "https://feeds.soundon.fm/podcasts/954689a5-3096-43a4-a80b-7810b219cef3.xml",
+      "transcript": "https://whatmkreallysaid.com/episodes/EP707_%E6%B4%BB%E4%BF%A0%E5%82%B3%E5%B0%8F%E6%A2%85%E7%B7%9A%E8%88%87%E7%AE%97%E5%8A%9B%E5%85%AD%E5%80%8B%E6%9C%88%E5%9B%9E%E6%9C%AC.md",
+      "youtube_metadata": "https://www.youtube.com/feeds/videos.xml?channel_id=UC23rnlQU_qE3cec9x709peA"
+    },
+    "fetched_at": "2026-12-11T02:10:41.229501+00:00"
+  },
+  "content_sha256": "4b1062bcb2d2979888d27dd8c804cca07dd975c448e6ab8a71cca8277e974c2d"
+}

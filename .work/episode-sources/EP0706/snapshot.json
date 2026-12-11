@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "episode": 706,
+  "official": {
+    "youtube_id": "esxnwq58ZyM",
+    "youtube_title": "EP706 | 👑",
+    "published_at": "2026-10-17T06:49:12+00:00",
+    "duration_seconds": 3126
+  },
+  "archive": {
+    "filename": "EP706_Roadster跳跳車與糖豆人盤面.md",
+    "display_title": "Roadster跳跳車與糖豆人盤面",
+    "date": "2026-10-17",
+    "summary": "Tesla Roadster 發布會讓主委直呼史上最震驚：車子吸在軌道上倒開、噴氣飛出去再落地，但他強調這不是飛天車，而是跳跳車，看完還立刻加匯 600 萬升級 Frost 版。市場端用糖豆人比喻地板越來越少、大錢開始沒有地方去；資減只有 50 億、台積電法說講這麼好盤還是攤在下面，讓他轉趨保守，並拆解 CoreWeave 垃圾債與 7 月爆倉 2.0 兩個劇本，關鍵看下一波反彈。Q&A 聊 30 國 500 人斬的羨慕、繼承老房子該不該賣，以及老是吵同一件事要不要分手。"
+  },
+  "transcript": {
+    "path": "transcript.md",
+    "size_bytes": 65714,
+    "sha256": "26e820f89fac4448f82a61157c13967468563aec4e3c5847deede9b647651246"
+  },
+  "provenance": {
+    "source_urls": {
+      "archive_index": "https://whatmkreallysaid.com/episodes.json",
+      "duration_metadata": "https://feeds.soundon.fm/podcasts/954689a5-3096-43a4-a80b-7810b219cef3.xml",
+      "transcript": "https://whatmkreallysaid.com/episodes/EP706_Roadster%E8%B7%B3%E8%B7%B3%E8%BB%8A%E8%88%87%E7%B3%96%E8%B1%86%E4%BA%BA%E7%9B%A4%E9%9D%A2.md",
+      "youtube_metadata": "https://www.youtube.com/@Gooaye/videos"
+    },
+    "fetched_at": "2026-12-11T02:10:40.075276+00:00"
+  },
+  "content_sha256": "66bf8c4bc685565a80b9cb8a1cae119caadbd3f2f0cd3a5fcb1780b39eff220b"
+}

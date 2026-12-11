@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "episode": 711,
+  "official": {
+    "youtube_id": "D6bBOFrKf9U",
+    "youtube_title": "EP711 | 🕊🐦🦚🦜🦉🦅🐦🐧",
+    "published_at": "2026-11-04T09:00:23+00:00",
+    "duration_seconds": 2974
+  },
+  "archive": {
+    "filename": "EP711_不用養牛與魏軍武將面相.md",
+    "display_title": "不用養牛與魏軍武將面相",
+    "date": "2026-11-04",
+    "summary": "完成 New Balance 10K 心情巨好，靜止心跳降到 60 幾，還發現鞋子穿錯，接著要挑戰半馬。市場端解讀 Palantir Q3：最大的問題只有太貴，案例顯示微調開源小模型能省下 95% 成本，Edge Device 從炒股 buzz word 變成新題材；主委用「想喝奶不用在家養牛」說明企業會付錢給 SI 業者。AMD 雙 beat，CPU 仍偏多。Q&A 從台積電算不算價值陷阱、中部做股票的人長得像魏軍武將，聊到太太外宿只親臉頰的婚姻難題。"
+  },
+  "transcript": {
+    "path": "transcript.md",
+    "size_bytes": 64564,
+    "sha256": "24d19c30c9a18cdc00119daf84c6daf555acf04741aa7292b94e7e4d30b825ae"
+  },
+  "provenance": {
+    "source_urls": {
+      "archive_index": "https://whatmkreallysaid.com/episodes.json",
+      "duration_metadata": "https://feeds.soundon.fm/podcasts/954689a5-3096-43a4-a80b-7810b219cef3.xml",
+      "transcript": "https://whatmkreallysaid.com/episodes/EP711_%E4%B8%8D%E7%94%A8%E9%A4%8A%E7%89%9B%E8%88%87%E9%AD%8F%E8%BB%8D%E6%AD%A6%E5%B0%87%E9%9D%A2%E7%9B%B8.md",
+      "youtube_metadata": "https://www.youtube.com/feeds/videos.xml?channel_id=UC23rnlQU_qE3cec9x709peA"
+    },
+    "fetched_at": "2026-12-11T02:10:45.336710+00:00"
+  },
+  "content_sha256": "08568eba2b30ea712fd30bda086e76966e8e1faa864476c18e36a475da723e5a"
+}

@@ -34,3 +34,8 @@
 - 類別：外部工具輸出的錯誤假設。
 - 訊號：EP703 最後一段為 YouTube 片尾套話且結束時間超過音訊長度，`import_asr_episodes.py` 的時間戳檢查會拒絕。
 - 預防：轉錄後先檢查最後數段 end ≤ 音訊長度與內容合理性；只移除明確幻覺段，並在 JSON `postprocessing` 記錄原文與時間。
+
+## 2026-12-11：YouTube RSS 只保留最新 15 集
+- 類別：對外部來源狀態的錯誤假設。
+- 訊號：EP704–EP706 有公開影片，但已掉出 RSS 範圍，acquirer 退回 Podcast identity，快照被標成 Video-less Episode。
+- 預防：補集前先比對 RSS 最舊一集；落後超過 15 集時，以官方頻道頁核對影片 ID 後再提交快照，不把 RSS 缺漏當成影片已下架。

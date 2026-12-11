@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "episode": 705,
+  "official": {
+    "youtube_id": "qlKNIwKglEg",
+    "youtube_title": "EP705 | 🎀",
+    "published_at": "2026-10-14T07:28:22+00:00",
+    "duration_seconds": 2998
+  },
+  "archive": {
+    "filename": "EP705_人多的地方與賭場不要哭.md",
+    "display_title": "人多的地方與賭場不要哭",
+    "date": "2026-10-14",
+    "summary": "帶小孩逛桃園、跟狗友打網球才知道什麼叫混亂，也聊報比賽就像牧場物語的祭典。市場端講主委的策略：盡量避開熱門區域，人多的地方不要去；Hock Tan 的賭場說點破投資人設下極端預期的矛盾，馬斯克回「No crying in casino」，AI 也讓主委的防守圈擴大，衛星、HBM 都能快速入門。Q&A 16 則，從狄仁傑冷笑話、看到五萬點鼓吹貸款 all in 正二，聊到日文課旁的正妹不敢要 IG 與喜不喜歡聖誕節。"
+  },
+  "transcript": {
+    "path": "transcript.md",
+    "size_bytes": 63104,
+    "sha256": "92f24ff093890374a497c15c23e29023d1ba55aedbbf117b2d2e26b9e6558b17"
+  },
+  "provenance": {
+    "source_urls": {
+      "archive_index": "https://whatmkreallysaid.com/episodes.json",
+      "duration_metadata": "https://feeds.soundon.fm/podcasts/954689a5-3096-43a4-a80b-7810b219cef3.xml",
+      "transcript": "https://whatmkreallysaid.com/episodes/EP705_%E4%BA%BA%E5%A4%9A%E7%9A%84%E5%9C%B0%E6%96%B9%E8%88%87%E8%B3%AD%E5%A0%B4%E4%B8%8D%E8%A6%81%E5%93%AD.md",
+      "youtube_metadata": "https://www.youtube.com/@Gooaye/videos"
+    },
+    "fetched_at": "2026-12-11T02:10:39.161845+00:00"
+  },
+  "content_sha256": "e71001b85bfd8eb81e361229dd62ff719912ce7d111d826c54f814540708b335"
+}
