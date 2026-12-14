@@ -28,9 +28,19 @@ def transcribe_mlx(audio, model_path):
     )
 
 
+def decode_with_ffmpeg(audio):
+    """16 kHz mono float32 PCM via the ffmpeg CLI (avoids PyAV version drift)."""
+    import numpy
+    pcm = subprocess.check_output([
+        'ffmpeg', '-nostdin', '-v', 'error', '-i', str(audio),
+        '-f', 's16le', '-ac', '1', '-ar', '16000', '-',
+    ])
+    return numpy.frombuffer(pcm, numpy.int16).astype(numpy.float32) / 32768.0
+
+
 def transcribe_faster(audio, model, threads):
     segments, info = model.transcribe(
-        str(audio), language='zh', task='transcribe', beam_size=1,
+        decode_with_ffmpeg(audio), language='zh', task='transcribe', beam_size=1,
         temperature=0.0, condition_on_previous_text=False,
         initial_prompt=INITIAL_PROMPT, vad_filter=False,
     )
