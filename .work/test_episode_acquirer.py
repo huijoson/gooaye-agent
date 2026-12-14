@@ -31,6 +31,7 @@ SOUNDON_FEED_URL = (
     "https://feeds.soundon.fm/podcasts/954689a5-3096-43a4-a80b-7810b219cef3.xml"
 )
 ARCHIVE_INDEX_URL = "https://whatmkreallysaid.com/episodes.json"
+CHANNEL_VIDEOS_URL = "https://www.youtube.com/@Gooaye/videos"
 ARCHIVE_FILENAME = "EP691_北海道敲門驚魂與人人一個Jarvis.md"
 TRANSCRIPT_URL = "https://whatmkreallysaid.com/episodes/" + quote(ARCHIVE_FILENAME)
 
@@ -77,6 +78,44 @@ def youtube_feed(latest_number: int = 691) -> bytes:
   </entry>
 </feed>
 """.encode()
+
+
+def channel_page(videos: list[tuple[str, str]]) -> bytes:
+    """Render a minimal channel videos page with one lockup per (id, title)."""
+    lockups = [
+        {
+            "richItemRenderer": {
+                "content": {
+                    "lockupViewModel": {
+                        "contentId": video_id,
+                        "contentType": "LOCKUP_CONTENT_TYPE_VIDEO",
+                        "metadata": {
+                            "lockupMetadataViewModel": {"title": {"content": title}}
+                        },
+                        # A stray videoId inside the lockup: identity must come
+                        # from contentId, not from whichever videoId is nearby.
+                        "contentImage": {"videoId": "decoyDecoy0"},
+                    }
+                }
+            }
+        }
+        for video_id, title in videos
+    ]
+    data = {"contents": {"richGridRenderer": {"contents": lockups}}}
+    return (
+        "<!DOCTYPE html><html><head></head><body><script nonce=\"x\">"
+        f"var ytInitialData = {json.dumps(data, ensure_ascii=False)};"
+        "</script></body></html>"
+    ).encode()
+
+
+def channel_page_response(videos: list[tuple[str, str]] | None = None) -> HttpResponse:
+    return HttpResponse(
+        url=CHANNEL_VIDEOS_URL,
+        status=200,
+        content_type="text/html; charset=utf-8",
+        body=channel_page(videos or [("J-e9oxqLzpc", "EP691 | 🎂")]),
+    )
 
 
 def soundon_feed(number: int = 691) -> bytes:
@@ -153,6 +192,7 @@ def ep691_responses() -> dict[str, HttpResponse]:
             content_type="text/markdown; charset=utf-8",
             body=transcript(),
         ),
+        CHANNEL_VIDEOS_URL: channel_page_response(),
     }
 
 
@@ -655,6 +695,7 @@ def ep232_responses(include_link: bool = True) -> dict[str, HttpResponse]:
             content_type="text/markdown; charset=utf-8",
             body=("歡迎收聽《股癌》，我是謝孟恭。" * 200).encode(),
         ),
+        CHANNEL_VIDEOS_URL: channel_page_response(),
     }
 
 

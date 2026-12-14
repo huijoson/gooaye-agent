@@ -10,7 +10,7 @@ from datetime import UTC, datetime
 from email.utils import parsedate_to_datetime
 from typing import Callable, Protocol
 from urllib.error import HTTPError
-from urllib.parse import quote
+from urllib.parse import quote, urlencode
 from urllib.request import Request, urlopen
 
 from domain import EpisodeSourceSnapshot, EpisodeSourceVerification
@@ -24,6 +24,9 @@ YOUTUBE_FEED_URL = (
 SOUNDON_FEED_URL = (
     "https://feeds.soundon.fm/podcasts/954689a5-3096-43a4-a80b-7810b219cef3.xml"
 )
+YOUTUBE_CHANNEL_VIDEOS_URL = "https://www.youtube.com/@Gooaye/videos"
+YOUTUBE_OEMBED_URL = "https://www.youtube.com/oembed"
+YOUTUBE_CHANNEL_AUTHOR = "Gooaye 股癌"
 ARCHIVE_INDEX_URL = "https://whatmkreallysaid.com/episodes.json"
 ARCHIVE_EPISODES_URL = "https://whatmkreallysaid.com/episodes/"
 
@@ -155,6 +158,8 @@ class EpisodeAcquirer:
         soundon_feed_url: str = SOUNDON_FEED_URL,
         archive_index_url: str = ARCHIVE_INDEX_URL,
         archive_episodes_url: str = ARCHIVE_EPISODES_URL,
+        youtube_channel_videos_url: str = YOUTUBE_CHANNEL_VIDEOS_URL,
+        youtube_oembed_url: str = YOUTUBE_OEMBED_URL,
     ) -> None:
         self.repository = repository
         self.http_client = http_client
@@ -163,6 +168,8 @@ class EpisodeAcquirer:
         self.soundon_feed_url = soundon_feed_url
         self.archive_index_url = archive_index_url
         self.archive_episodes_url = archive_episodes_url.rstrip("/") + "/"
+        self.youtube_channel_videos_url = youtube_channel_videos_url
+        self.youtube_oembed_url = youtube_oembed_url
 
     def _response_body(
         self,
@@ -222,6 +229,116 @@ class EpisodeAcquirer:
         raise EpisodeNotInOfficialFeedError(
             f"EP{number} is not present in the official feed window"
         )
+
+    @staticmethod
+    def _starts_with_episode(title: str, number: int) -> bool:
+        return re.match(rf"EP0*{number}(?!\d)", title.strip(), re.IGNORECASE) is not None
+
+    def _channel_page_video(self, number: int) -> dict | None:
+        """Find the episode's video on the official channel videos page.
+
+        The page embeds ``ytInitialData``; every video is a ``lockupViewModel``
+        whose ``contentId`` is the video ID and whose title is
+        ``metadata.lockupMetadataViewModel.title.content``. The page lists more
+        uploads than the 15-entry RSS feed, so it bridges the gap between the
+        feed window and legacy channel metadata. Returns ``None`` when the page
+        does not list the episode.
+        """
+        body = self._response_body(
+            self.youtube_channel_videos_url,
+            "text/html",
+            ("text/html",),
+        )
+        try:
+            html = body.decode("utf-8")
+        except UnicodeDecodeError as exc:
+            raise SourceFormatError("YouTube channel page is not UTF-8") from exc
+        marker = re.search(r"\bytInitialData\s*=\s*", html)
+        if marker is None:
+            raise SourceFormatError("YouTube channel page has no ytInitialData")
+        try:
+            data, _ = json.JSONDecoder().raw_decode(html, marker.end())
+        except json.JSONDecodeError as exc:
+            raise SourceFormatError(
+                f"YouTube channel page ytInitialData is invalid JSON: {exc}"
+            ) from exc
+
+        matches: dict[str, str] = {}
+        stack: list[object] = [data]
+        while stack:
+            node = stack.pop()
+            if isinstance(node, list):
+                stack.extend(node)
+                continue
+            if not isinstance(node, dict):
+                continue
+            lockup = node.get("lockupViewModel")
+            if isinstance(lockup, dict):
+                video_id = lockup.get("contentId")
+                title = (
+                    lockup.get("metadata", {})
+                    .get("lockupMetadataViewModel", {})
+                    .get("title", {})
+                    .get("content")
+                )
+                if (
+                    isinstance(video_id, str)
+                    and isinstance(title, str)
+                    and self._starts_with_episode(title, number)
+                ):
+                    matches[video_id] = title.strip()
+            stack.extend(node.values())
+        if not matches:
+            return None
+        if len(matches) > 1:
+            raise SourceMismatchError(
+                f"YouTube channel page lists EP{number} under several videos: "
+                + ", ".join(sorted(matches))
+            )
+        ((video_id, title),) = matches.items()
+        if not re.fullmatch(r"[A-Za-z0-9_-]{11}", video_id):
+            raise SourceFormatError(f"YouTube channel page video ID for EP{number} is invalid")
+        return {"youtube_id": video_id, "youtube_title": title}
+
+    def _confirm_video(self, number: int, youtube_id: str) -> None:
+        """Confirm through oEmbed that the video is the channel's EP upload."""
+        url = self.youtube_oembed_url + "?" + urlencode(
+            {
+                "format": "json",
+                "url": f"https://www.youtube.com/watch?v={youtube_id}",
+            }
+        )
+        body = self._response_body(url, "application/json", ("application/json",))
+        try:
+            payload = json.loads(body.decode("utf-8"))
+        except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+            raise SourceFormatError(f"YouTube oEmbed is invalid JSON: {exc}") from exc
+        if not isinstance(payload, dict):
+            raise SourceFormatError("YouTube oEmbed must be a JSON object")
+        title = payload.get("title")
+        if not isinstance(title, str) or not self._starts_with_episode(title, number):
+            raise SourceMismatchError(
+                f"YouTube oEmbed title for {youtube_id} does not name EP{number}"
+            )
+        if payload.get("author_name") != YOUTUBE_CHANNEL_AUTHOR:
+            raise SourceMismatchError(
+                f"YouTube oEmbed author for {youtube_id} is not {YOUTUBE_CHANNEL_AUTHOR}"
+            )
+
+    def _channel_page_identity(self, number: int) -> tuple[dict, dict] | None:
+        """Resolve identity from the channel page, with SoundOn date/duration."""
+        video = self._channel_page_video(number)
+        if video is None:
+            return None
+        self._confirm_video(number, video["youtube_id"])
+        soundon = self._soundon_entry(number)
+        official = {
+            "number": number,
+            "youtube_id": video["youtube_id"],
+            "youtube_title": video["youtube_title"],
+            "published_at": soundon["published_at"].isoformat(),
+        }
+        return official, soundon
 
     def _soundon_entry(self, number: int) -> dict:
         body = self._response_body(
@@ -380,6 +497,10 @@ class EpisodeAcquirer:
                     }
                     identity_metadata_source = legacy["metadata_source"]
                     duration_metadata_source = legacy["metadata_source"]
+                elif (channel := self._channel_page_identity(number)) is not None:
+                    official, soundon = channel
+                    identity_metadata_source = self.youtube_channel_videos_url
+                    duration_metadata_source = self.soundon_feed_url
                 else:
                     official, soundon = self._podcast_identity(number, no_video)
                     identity_metadata_source = self.soundon_feed_url
@@ -504,5 +625,7 @@ __all__ = [
     "SourceMismatchError",
     "SourceNetworkError",
     "UrlLibHttpClient",
+    "YOUTUBE_CHANNEL_VIDEOS_URL",
     "YOUTUBE_FEED_URL",
+    "YOUTUBE_OEMBED_URL",
 ]

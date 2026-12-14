@@ -39,3 +39,4 @@
 - 類別：對外部來源狀態的錯誤假設。
 - 訊號：EP704–EP706 有公開影片，但已掉出 RSS 範圍，acquirer 退回 Podcast identity，快照被標成 Video-less Episode。
 - 預防：補集前先比對 RSS 最舊一集；落後超過 15 集時，以官方頻道頁核對影片 ID 後再提交快照，不把 RSS 缺漏當成影片已下架。
+- 後續：acquirer 已在 Podcast identity 前自動查官方頻道頁並以 oEmbed 確認（ADR 0008），不再需要手動補登。

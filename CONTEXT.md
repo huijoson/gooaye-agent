@@ -75,7 +75,8 @@
 
 ### 10. Episode Acquirer (`episode_acquirer.py`)
 - 將 YouTube RSS 的 identity/title、SoundOn RSS 的 duration/date，以及非官方 archive 的策展 metadata/Full Transcript 對齊成一個 `EpisodeSourceSnapshot`。
-- 識別權威依序為官方 YouTube RSS、legacy channel metadata、官方 Podcast feed；最後一層產生 Video-less Episode，見 [ADR 0007](docs/adr/0007-podcast-identity-for-video-less-episodes.md)。
+- 識別權威依序為官方 YouTube RSS（僅最新 15 集）、legacy channel metadata、官方頻道影片頁（`@Gooaye/videos` 的 `ytInitialData`，以 oEmbed 確認標題與作者）、官方 Podcast feed；頻道頁命中時 provenance 的 `youtube_metadata` 記錄頻道頁，日期與長度仍取自 SoundOn，見 [ADR 0008](docs/adr/0008-channel-page-identity-beyond-the-rss-window.md)。
+- 只有頻道頁成功載入且未列出該集時，才退到最後一層產生 Video-less Episode，見 [ADR 0007](docs/adr/0007-podcast-identity-for-video-less-episodes.md)；頻道頁無法讀取或 oEmbed 不符時直接失敗，不把 RSS 缺漏當成影片已下架。
 - **介面 (Interface)**：`acquire(number, force=False)` 與 `acquire_latest(force=False)`。預設第三方來源未齊全時失敗；顯式官方音訊 ASR 補集政策見 [ADR 0006](docs/adr/0006-official-audio-asr-fallback.md)。取得來源不自動合成或發布。
 
 ### 11. Transcript Processor (`transcript_processor.py`)
