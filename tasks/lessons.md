@@ -39,3 +39,8 @@
 - 類別：對外部來源狀態的錯誤假設。
 - 訊號：EP704–EP706 有公開影片，但已掉出 RSS 範圍，acquirer 退回 Podcast identity，快照被標成 Video-less Episode。
 - 預防：補集前先比對 RSS 最舊一集；落後超過 15 集時，以官方頻道頁核對影片 ID 後再提交快照，不把 RSS 缺漏當成影片已下架。
+
+## 2026-12-14：CPU 轉錄環境的相依版本
+- 類別：對外部工具的錯誤假設。
+- 訊號：faster-whisper 1.2.1 呼叫 `av.open(..., metadata_errors=...)`，PyAV 19 已不接受這個參數；較舊的 PyAV 又沒有 Python 3.13 的預編譯套件。另外，模型以指定 revision 下載後沒有 `main` ref，離線載入時找不到快取。
+- 預防：改用 ffmpeg CLI 解碼成 16 kHz 單聲道 PCM 再交給模型，並用 `--revision` 固定模型版本。下載 Hugging Face 模型時設定 `HF_HUB_DISABLE_XET=1`，只需開放 huggingface.co 與 us.aws.cdn.hf.co。SoundOn 音檔會轉址到 filesb.soundon.fm。

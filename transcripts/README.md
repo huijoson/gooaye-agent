@@ -2,8 +2,8 @@
 
 本目錄為獨立永久封存的股癌 (Gooaye) Podcast 完整逐字稿集合，旨在作為防範外部非官方逐字稿網站（如 whatmkreallysaid.com）未來可能下線或資料失聯的獨立冷備份存檔層。
 
-- **總集數：** 711 集 (EP0001 - EP0711)
-- **涵蓋時間：** 2020-02-27 至 2026-11-04
+- **總集數：** 721 集 (EP0001 - EP0721)
+- **涵蓋時間：** 2020-02-27 至 2026-12-09
 - **規格：** 包含標準 YAML Frontmatter；第三方逐字稿保留原文，自動語音轉錄另列音訊與模型來源。
 - **存放定位：** 獨立於 `.work/` 處理管線與 `gooaye-youtube-notes/` 雙層導航筆記發布目錄之外
 - **來源：** 各集記錄逐字稿來源；自動轉錄不代表已逐句人工校對。
@@ -723,3 +723,13 @@
 | EP0709 | 2026-10-28 | 52:15 | 跑步練心與S1恐怖平衡 | [EP0709.md](EP0709.md) | [YouTube](https://www.youtube.com/watch?v=rOxoB0xqfiw) |
 | EP0710 | 2026-10-31 | 50:53 | 小次郎看盤與喪失宙斯法則 | [EP0710.md](EP0710.md) | [YouTube](https://www.youtube.com/watch?v=4gYDl3wY8fA) |
 | EP0711 | 2026-11-04 | 49:34 | 不用養牛與魏軍武將面相 | [EP0711.md](EP0711.md) | [YouTube](https://www.youtube.com/watch?v=D6bBOFrKf9U) |
+| EP0712 | 2026-11-07 | 54:36 | EP712 \| 🦌 | [EP0712.md](EP0712.md) | [YouTube](https://www.youtube.com/watch?v=B29biCAkl70) |
+| EP0713 | 2026-11-11 | 52:13 | EP713 \| 🌲 | [EP0713.md](EP0713.md) | [YouTube](https://www.youtube.com/watch?v=kaHEk8Kb854) |
+| EP0714 | 2026-11-14 | 50:49 | EP714 \| 🥏 | [EP0714.md](EP0714.md) | [YouTube](https://www.youtube.com/watch?v=4eld9a5q5l0) |
+| EP0715 | 2026-11-18 | 51:58 | EP715 \| 🥐 | [EP0715.md](EP0715.md) | [YouTube](https://www.youtube.com/watch?v=he7MpS37yQI) |
+| EP0716 | 2026-11-21 | 52:37 | EP716 \| 🍒 | [EP0716.md](EP0716.md) | [YouTube](https://www.youtube.com/watch?v=TBTMp-Gqieg) |
+| EP0717 | 2026-11-25 | 50:31 | EP717 \| 🦪 | [EP0717.md](EP0717.md) | [YouTube](https://www.youtube.com/watch?v=6mQCdt-T4qY) |
+| EP0718 | 2026-11-28 | 51:09 | EP718 \| 🦝 | [EP0718.md](EP0718.md) | [YouTube](https://www.youtube.com/watch?v=0UOcbS3l3SQ) |
+| EP0719 | 2026-12-02 | 50:37 | EP719 \| garmin run 21k 02:08:28 | [EP0719.md](EP0719.md) | [YouTube](https://www.youtube.com/watch?v=4c1CAVc7gEM) |
+| EP0720 | 2026-12-05 | 50:49 | EP720 \| 🌰 | [EP0720.md](EP0720.md) | [YouTube](https://www.youtube.com/watch?v=43zjCA2sU3Q) |
+| EP0721 | 2026-12-09 | 51:06 | EP721 \| 🌵 | [EP0721.md](EP0721.md) | [YouTube](https://www.youtube.com/watch?v=qOGoAbKnPHY) |
